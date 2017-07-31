@@ -1,4 +1,4 @@
-# Welcome to the Audio Eliza developer wiki
+# Audio Eliza developer wiki
 
 Here are explanations of the different classes and functions that were used in this bot.  
 
